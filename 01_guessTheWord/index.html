@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+<head> 
+    <charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title></title>
     <link rel="stylesheet" href="style.css">
@@ -14,10 +14,18 @@
     <h1></h1>
     <div class="guess-game">
         <div class="game-area">
+            <button class="reset-game" type="button" aria-label="Reset game" title="Reset game">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M20 11a8 8 0 0 0-14.9-3L3 11"></path>
+                    <path d="M3 5v6h6"></path>
+                    <path d="M4 13a8 8 0 0 0 14.9 3L21 13"></path>
+                    <path d="M21 19v-6h-6"></path>
+                </svg>
+            </button>
             <div class="inputs"></div>
             <div class="control">
                 <button class="check">Check Word</button>
-                <button class="hint"> <span></span> Hint </button>
+                <button class="hints"> <span></span> Hint </button>
             </div>
             <div class="message"></div>
         </div>
