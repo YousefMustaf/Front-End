@@ -154,6 +154,8 @@ function handleGuesses() {
         }
     }
 } 
+
+
 function getHint() {
     if (numberOffHints > 0) {
         numberOffHints--;
